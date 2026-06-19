@@ -6,5 +6,5 @@ on:
     pull-requests: write
   jobs:
     welcome:
-      name: Post Welcome comment: 
+      name: Post Welcome comment
       runs_on: ubuntu-latest
